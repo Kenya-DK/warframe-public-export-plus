@@ -1424,6 +1424,20 @@
         "tradable": true,
         "introducedAt": 1379122770
     },
+    "/Lotus/Upgrades/Mods/Warframe/AvatarParkourArmorRegenMod": {
+        "name": "/Lotus/Language/Mods/WarframeParkourArmorRegenMod",
+        "icon": "/Lotus/Interface/Cards/Images/Parkour/AvatarParkourArmorRegenMod.png",
+        "polarity": "AP_DEFENSE",
+        "rarity": "UNCOMMON",
+        "codexSecret": false,
+        "baseDrain": 2,
+        "fusionLimit": 5,
+        "compat": "/Lotus/Types/Game/PowerSuits/PlayerPowerSuit",
+        "compatName": "WARFRAME",
+        "type": "WARFRAME",
+        "tradable": true,
+        "introducedAt": 1796832211
+    },
     "/Lotus/Upgrades/Mods/Warframe/AvatarMissionSpecificResistanceIce": {
         "name": "/Lotus/Language/Items/WarframeModMissionResistIce",
         "icon": "/Lotus/Interface/Cards/Images/AvatarMods/AvatarMissionSpecificResistanceIce.png",
@@ -1512,6 +1526,20 @@
         "type": "WARFRAME",
         "tradable": true,
         "introducedAt": 1539352603
+    },
+    "/Lotus/Upgrades/Mods/Warframe/AvatarHealthRegenMaxMod": {
+        "name": "/Lotus/Language/Mods/WarframeHealthRegenMaxMod",
+        "icon": "/Lotus/Interface/Cards/Images/AvatarMods/AvatarHealthRegenMaxMod.png",
+        "polarity": "AP_DEFENSE",
+        "rarity": "UNCOMMON",
+        "codexSecret": false,
+        "baseDrain": 2,
+        "fusionLimit": 10,
+        "compat": "/Lotus/Types/Game/PowerSuits/PlayerPowerSuit",
+        "compatName": "WARFRAME",
+        "type": "WARFRAME",
+        "tradable": true,
+        "introducedAt": 1796832211
     },
     "/Lotus/Upgrades/Mods/Warframe/AvatarHealthMaxMod": {
         "name": "/Lotus/Language/Items/WarframeModHealthMax",
@@ -2548,6 +2576,34 @@
         "tradable": true,
         "introducedAt": 1414155128
     },
+    "/Lotus/Upgrades/Mods/Shotgun/WeaponWeakpointVoidStatusShotgunMod": {
+        "name": "/Lotus/Language/Mods/WeaponShotgunWeakpointVoidStatusMod",
+        "icon": "/Lotus/Interface/Cards/Images/Shotgun/WeaponWeakpointVoidStatusShotgunMod.png",
+        "polarity": "AP_TACTIC",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 6,
+        "fusionLimit": 3,
+        "compat": "/Lotus/Weapons/Tenno/Shotgun/LotusShotgun",
+        "compatName": "Shotgun",
+        "type": "PRIMARY",
+        "tradable": true,
+        "introducedAt": 1796832211
+    },
+    "/Lotus/Upgrades/Mods/Shotgun/WeaponWeakpointMercyKillShotgunMod": {
+        "name": "/Lotus/Language/Mods/WeaponShotgunWeakpointDamageMercyMod",
+        "icon": "/Lotus/Interface/Cards/Images/Shotgun/WeaponWeakpointMercyKillShotgunMod.png",
+        "polarity": "AP_TACTIC",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 6,
+        "fusionLimit": 3,
+        "compat": "/Lotus/Weapons/Tenno/Shotgun/LotusShotgun",
+        "compatName": "Shotgun",
+        "type": "PRIMARY",
+        "tradable": true,
+        "introducedAt": 1796832211
+    },
     "/Lotus/Upgrades/Mods/Shotgun/WeaponToxinDamageMod": {
         "name": "/Lotus/Language/Items/PoisonDamageShotgunMod",
         "icon": "/Lotus/Interface/Cards/Images/Shotgun/PoisonDamageShotgunMod.png",
@@ -2561,6 +2617,19 @@
         "type": "PRIMARY",
         "tradable": true,
         "introducedAt": 1384993412
+    },
+    "/Lotus/Upgrades/Mods/Shotgun/WeaponTauDamageMod": {
+        "name": "/Lotus/Language/Upgrades/WeaponTauDamageShotgunMod",
+        "icon": "/Lotus/Interface/Cards/Images/Shotgun/WeaponTauDamageMod.png",
+        "polarity": "AP_TACTIC",
+        "rarity": "UNCOMMON",
+        "codexSecret": false,
+        "baseDrain": 6,
+        "fusionLimit": 5,
+        "compat": "/Lotus/Weapons/Tenno/Shotgun/LotusShotgun",
+        "compatName": "Shotgun",
+        "type": "PRIMARY",
+        "tradable": true
     },
     "/Lotus/Upgrades/Mods/Shotgun/WeaponStunChanceMod": {
         "name": "/Lotus/Language/Items/ShotgunModStunChance",
@@ -2603,6 +2672,20 @@
         "type": "PRIMARY",
         "tradable": true,
         "introducedAt": 1384993412
+    },
+    "/Lotus/Upgrades/Mods/Shotgun/WeaponShotgunWeakpointDamageMod": {
+        "name": "/Lotus/Language/Mods/WeaponShotgunWeakpointDamageMod",
+        "icon": "/Lotus/Interface/Cards/Images/Shotgun/WeaponShotgunWeakpointDamageMod.png",
+        "polarity": "AP_TACTIC",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 6,
+        "fusionLimit": 5,
+        "compat": "/Lotus/Weapons/Tenno/Shotgun/LotusShotgun",
+        "compatName": "Shotgun",
+        "type": "PRIMARY",
+        "tradable": true,
+        "introducedAt": 1796832211
     },
     "/Lotus/Upgrades/Mods/Shotgun/WeaponShotgunFactionDamageMurmurs": {
         "name": "/Lotus/Language/Mods/ShotgunModFactionDamageMurmurs",
@@ -3554,6 +3637,20 @@
         "type": "PRIMARY",
         "tradable": true,
         "introducedAt": 1381356724
+    },
+    "/Lotus/Upgrades/Mods/Shotgun/DualStat/CorrosiveCritDamageShotgunMod": {
+        "name": "/Lotus/Language/Upgrades/CorrosiveCritDamageShotgunMod",
+        "icon": "/Lotus/Interface/Cards/Images/Shotgun/CorrosiveCritDamageShotgunMod.png",
+        "polarity": "AP_ATTACK",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 4,
+        "fusionLimit": 3,
+        "compat": "/Lotus/Weapons/Tenno/Shotgun/LotusShotgun",
+        "compatName": "Shotgun",
+        "type": "PRIMARY",
+        "tradable": true,
+        "introducedAt": 1796832211
     },
     "/Lotus/Upgrades/Mods/Shotgun/DualStat/ColdDmgReloadSpeedMod": {
         "name": "/Lotus/Language/Mods/ColdDmgReloadSpeedMod",
@@ -4945,6 +5042,19 @@
         "tradable": true,
         "introducedAt": 1591896588
     },
+    "/Lotus/Upgrades/Mods/Sentinel/Kubrow/KubrowTauMod": {
+        "name": "/Lotus/Language/Upgrades/KubrowTauMod",
+        "icon": "/Lotus/Interface/Cards/Images/Kubrow/WeaponTauDamageMod.png",
+        "polarity": "AP_TACTIC",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 4,
+        "fusionLimit": 5,
+        "compat": "/Lotus/Types/Friendly/Pets/BeastPetMeleeWeaponBase",
+        "compatName": "Claws",
+        "type": "MELEE",
+        "tradable": true
+    },
     "/Lotus/Upgrades/Mods/Sentinel/Kubrow/KubrowShieldRechargeRateMod": {
         "name": "/Lotus/Language/Items/KubrowShieldRegenModName",
         "icon": "/Lotus/Interface/Cards/Images/Kubrow/KubrowShieldRegen.png",
@@ -5231,6 +5341,20 @@
         "tradable": true,
         "introducedAt": 1541709980
     },
+    "/Lotus/Upgrades/Mods/Sentinel/Kubrow/DualStat/KubrowCorrosiveEventMeleeMod": {
+        "name": "/Lotus/Language/Upgrades/KubrowCorrosiveEventMeleeMod",
+        "icon": "/Lotus/Interface/Cards/Images/Kubrow/KubrowCorrosiveEventMeleeMod.png",
+        "polarity": "AP_ATTACK",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 4,
+        "fusionLimit": 3,
+        "compat": "/Lotus/Types/Friendly/Pets/BeastPetMeleeWeaponBase",
+        "compatName": "Claws",
+        "type": "MELEE",
+        "tradable": true,
+        "introducedAt": 1796832211
+    },
     "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/KubrowToxicConversionMod": {
         "name": "/Lotus/Language/Pets/KubrowToxicConversionModName",
         "icon": "/Lotus/Interface/Cards/Images/Kubrow/KubrowToxicConversionMod.png",
@@ -5431,6 +5555,20 @@
         "tradable": true,
         "introducedAt": 1369347222
     },
+    "/Lotus/Upgrades/Mods/Rifle/WeaponWeakpointMercyKillRifleMod": {
+        "name": "/Lotus/Language/Mods/WeaponRifleWeakpointDamageMercyMod",
+        "icon": "/Lotus/Interface/Cards/Images/Rifle/WeaponWeakpointMercyKillRifleMod.png",
+        "polarity": "AP_TACTIC",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 6,
+        "fusionLimit": 3,
+        "compat": "/Lotus/Weapons/Tenno/Rifle/LotusRifle",
+        "compatName": "Rifle",
+        "type": "PRIMARY",
+        "tradable": true,
+        "introducedAt": 1796832211
+    },
     "/Lotus/Upgrades/Mods/Rifle/WeaponWeakpointCriticalChanceMod": {
         "name": "/Lotus/Language/Mods/WeaponWeakpointCriticalChanceRifleMod",
         "icon": "/Lotus/Interface/Cards/Images/Rifle/WeaponWeakpointCriticalChanceMod.png",
@@ -5458,6 +5596,19 @@
         "type": "PRIMARY",
         "tradable": true,
         "introducedAt": 1384993412
+    },
+    "/Lotus/Upgrades/Mods/Rifle/WeaponTauDamageMod": {
+        "name": "/Lotus/Language/Upgrades/WeaponTauDamageRifleMod",
+        "icon": "/Lotus/Interface/Cards/Images/Rifle/WeaponTauDamageMod.png",
+        "polarity": "AP_TACTIC",
+        "rarity": "UNCOMMON",
+        "codexSecret": false,
+        "baseDrain": 6,
+        "fusionLimit": 5,
+        "compat": "/Lotus/Weapons/Tenno/Rifle/LotusRifle",
+        "compatName": "Rifle",
+        "type": "PRIMARY",
+        "tradable": true
     },
     "/Lotus/Upgrades/Mods/Rifle/WeaponStunChanceMod": {
         "name": "/Lotus/Language/Items/RifleModStunChance",
@@ -5533,6 +5684,20 @@
         "type": "PRIMARY",
         "tradable": true,
         "introducedAt": 1384993412
+    },
+    "/Lotus/Upgrades/Mods/Rifle/WeaponRifleWeakpointDamageMod": {
+        "name": "/Lotus/Language/Mods/WeaponRifleWeakpointDamageMod",
+        "icon": "/Lotus/Interface/Cards/Images/Rifle/WeaponRifleWeakpointDamageMod.png",
+        "polarity": "AP_TACTIC",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 6,
+        "fusionLimit": 5,
+        "compat": "/Lotus/Weapons/Tenno/Rifle/LotusRifle",
+        "compatName": "Rifle",
+        "type": "PRIMARY",
+        "tradable": true,
+        "introducedAt": 1796832211
     },
     "/Lotus/Upgrades/Mods/Rifle/WeaponRifleConvertAmmoMod": {
         "name": "/Lotus/Language/Items/RifleModConvertAmmo",
@@ -6546,37 +6711,6 @@
         "tradable": true,
         "introducedAt": 1461949458
     },
-    "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveZylokAugmentMod": {
-        "name": "/Lotus/Language/Mods/NightwaveZylokAugmentMod",
-        "icon": "/Lotus/Interface/Cards/Images/Nightwave/NightwaveZylokAugmentMod.png",
-        "polarity": "AP_ATTACK",
-        "rarity": "RARE",
-        "codexSecret": false,
-        "baseDrain": 2,
-        "fusionLimit": 5,
-        "compat": "/Lotus/Weapons/Tenno/Pistols/ConclaveLeverPistol/ConclaveLeverPistol",
-        "compatName": "Zylok",
-        "type": "SECONDARY",
-        "tradable": true,
-        "introducedAt": 1669824106
-    },
-    "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveTigrisAugmentMod": {
-        "name": "/Lotus/Language/Mods/NightwaveTigrisAugmentMod",
-        "icon": "/Lotus/Interface/Cards/Images/Nightwave/NightwaveTigrisAugmentMod.png",
-        "polarity": "AP_TACTIC",
-        "rarity": "RARE",
-        "codexSecret": false,
-        "baseDrain": 4,
-        "fusionLimit": 5,
-        "compat": "/Lotus/Weapons/Tenno/LongGuns/DoubleBarrelShotgun/TennoDoubleBarrelShotgun",
-        "compatName": "Tigris",
-        "incompatibilityTags": [
-            "POWER_WEAPON"
-        ],
-        "type": "PRIMARY",
-        "tradable": true,
-        "introducedAt": 1647453488
-    },
     "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveTiberonAugmentMod": {
         "name": "/Lotus/Language/Mods/NightwaveTiberonAugmentMod",
         "icon": "/Lotus/Interface/Cards/Images/Nightwave/NightwaveTiberonAugmentMod.png",
@@ -6633,20 +6767,6 @@
         "tradable": true,
         "introducedAt": 1761246300
     },
-    "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveGorgonAugmentMod": {
-        "name": "/Lotus/Language/Mods/NightwaveGorgonAugmentMod",
-        "icon": "/Lotus/Interface/Cards/Images/Nightwave/NightwaveGorgonAugmentMod.png",
-        "polarity": "AP_TACTIC",
-        "rarity": "RARE",
-        "codexSecret": false,
-        "baseDrain": 2,
-        "fusionLimit": 5,
-        "compat": "/Lotus/Weapons/Tenno/Rifle/HeavyRifle",
-        "compatName": "Gorgon",
-        "type": "PRIMARY",
-        "tradable": true,
-        "introducedAt": 1669824106
-    },
     "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveEmbolistAugmentMod": {
         "name": "/Lotus/Language/Mods/NightwaveEmbolistAugmentMod",
         "icon": "/Lotus/Interface/Cards/Images/Nightwave/NightwaveEmbolistAugmentMod.png",
@@ -6688,23 +6808,6 @@
         "type": "PRIMARY",
         "tradable": true,
         "introducedAt": 1761246300
-    },
-    "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveAkjagaraAugmentMod": {
-        "name": "/Lotus/Language/Mods/NightwaveAkjagaraAugmentMod",
-        "icon": "/Lotus/Interface/Cards/Images/Nightwave/NightwaveAkjagaraAugmentMod.png",
-        "polarity": "AP_ATTACK",
-        "rarity": "RARE",
-        "codexSecret": false,
-        "baseDrain": 4,
-        "fusionLimit": 5,
-        "compat": "/Lotus/Weapons/Tenno/Pistols/TigrisRedeemerSetPistol/TnoBladedPistols",
-        "compatName": "Akjagara",
-        "incompatibilityTags": [
-            "POWER_WEAPON"
-        ],
-        "type": "SECONDARY",
-        "tradable": true,
-        "introducedAt": 1647453488
     },
     "/Lotus/Upgrades/Mods/Rifle/Event/CorpusArena/TetraCorpusArenaMod": {
         "name": "/Lotus/Language/Mods/TetraCorpusArenaModName",
@@ -7122,6 +7225,20 @@
         "type": "PRIMARY",
         "tradable": true,
         "introducedAt": 1381356724
+    },
+    "/Lotus/Upgrades/Mods/Rifle/DualStat/CorrosiveFireRateRifleMod": {
+        "name": "/Lotus/Language/Upgrades/CorrosiveFireRateRifleMod",
+        "icon": "/Lotus/Interface/Cards/Images/Rifle/CorrosiveFireRateRifleMod.png",
+        "polarity": "AP_ATTACK",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 4,
+        "fusionLimit": 3,
+        "compat": "/Lotus/Weapons/Tenno/Rifle/LotusRifle",
+        "compatName": "Rifle",
+        "type": "PRIMARY",
+        "tradable": true,
+        "introducedAt": 1796832211
     },
     "/Lotus/Upgrades/Mods/Randomized/RawShotgunRandomMod": {
         "name": "/Lotus/Language/Omega/OmegaShotgunMod",
@@ -9333,6 +9450,20 @@
         "tradable": true,
         "introducedAt": 1431450580
     },
+    "/Lotus/Upgrades/Mods/Pistol/WeaponWeakpointMercyKillPistolMod": {
+        "name": "/Lotus/Language/Mods/WeaponPistolWeakpointDamageMercyMod",
+        "icon": "/Lotus/Interface/Cards/Images/Pistol/WeaponWeakpointMercyKillPistolMod.png",
+        "polarity": "AP_TACTIC",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 6,
+        "fusionLimit": 3,
+        "compat": "/Lotus/Weapons/Tenno/Pistol/LotusPistol",
+        "compatName": "Pistol",
+        "type": "SECONDARY",
+        "tradable": true,
+        "introducedAt": 1796832211
+    },
     "/Lotus/Upgrades/Mods/Pistol/WeaponWeakpointCriticalChanceMod": {
         "name": "/Lotus/Language/Mods/WeaponWeakpointCriticalChancePistolMod",
         "icon": "/Lotus/Interface/Cards/Images/Pistol/WeaponWeakpointCriticalChanceMod.png",
@@ -9360,6 +9491,19 @@
         "type": "SECONDARY",
         "tradable": true,
         "introducedAt": 1384993412
+    },
+    "/Lotus/Upgrades/Mods/Pistol/WeaponTauDamageMod": {
+        "name": "/Lotus/Language/Upgrades/WeaponTauDamagePistolMod",
+        "icon": "/Lotus/Interface/Cards/Images/Pistol/WeaponTauDamageMod.png",
+        "polarity": "AP_TACTIC",
+        "rarity": "UNCOMMON",
+        "codexSecret": false,
+        "baseDrain": 6,
+        "fusionLimit": 5,
+        "compat": "/Lotus/Weapons/Tenno/Pistol/LotusPistol",
+        "compatName": "Pistol",
+        "type": "SECONDARY",
+        "tradable": true
     },
     "/Lotus/Upgrades/Mods/Pistol/WeaponStunChanceMod": {
         "name": "/Lotus/Language/Items/PistolModStunChance",
@@ -9489,6 +9633,20 @@
         "type": "SECONDARY",
         "tradable": true,
         "introducedAt": 1369347222
+    },
+    "/Lotus/Upgrades/Mods/Pistol/WeaponPistolWeakpointDamageMod": {
+        "name": "/Lotus/Language/Mods/WeaponPistolWeakpointDamageMod",
+        "icon": "/Lotus/Interface/Cards/Images/Pistol/WeaponPistolWeakpointDamageMod.png",
+        "polarity": "AP_TACTIC",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 6,
+        "fusionLimit": 5,
+        "compat": "/Lotus/Weapons/Tenno/Pistol/LotusPistol",
+        "compatName": "Pistol",
+        "type": "SECONDARY",
+        "tradable": true,
+        "introducedAt": 1796832211
     },
     "/Lotus/Upgrades/Mods/Pistol/WeaponPistolFactionDamageMurmurs": {
         "name": "/Lotus/Language/Mods/PistolModFactionDamageMurmurs",
@@ -10526,6 +10684,20 @@
         "tradable": true,
         "introducedAt": 1414155128
     },
+    "/Lotus/Upgrades/Mods/Pistol/DualStat/CorrosiveCritChancePistolMod": {
+        "name": "/Lotus/Language/Upgrades/CorrosiveCritChancePistolMod",
+        "icon": "/Lotus/Interface/Cards/Images/Pistol/CorrosiveCritChancePistolMod.png",
+        "polarity": "AP_ATTACK",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 4,
+        "fusionLimit": 3,
+        "compat": "/Lotus/Weapons/Tenno/Pistol/LotusPistol",
+        "compatName": "Pistol",
+        "type": "SECONDARY",
+        "tradable": true,
+        "introducedAt": 1796832211
+    },
     "/Lotus/Upgrades/Mods/OrokinChallenge/OrokinChallengeModStealth": {
         "name": "/Lotus/Language/Items/OrokinChallengeModStealth",
         "icon": "/Lotus/Interface/Cards/Images/OrokinMoonChallenges/OrokinChallengeModStealth.png",
@@ -11140,6 +11312,19 @@
         "type": "MELEE",
         "tradable": true,
         "introducedAt": 1384993412
+    },
+    "/Lotus/Upgrades/Mods/Melee/WeaponTauDamageMod": {
+        "name": "/Lotus/Language/Upgrades/WeaponTauDamageMeleeMod",
+        "icon": "/Lotus/Interface/Cards/Images/Melee/WeaponTauDamageMod.png",
+        "polarity": "AP_TACTIC",
+        "rarity": "UNCOMMON",
+        "codexSecret": false,
+        "baseDrain": 6,
+        "fusionLimit": 5,
+        "compat": "/Lotus/Weapons/Tenno/Melee/PlayerMeleeWeapon",
+        "compatName": "Melee",
+        "type": "MELEE",
+        "tradable": true
     },
     "/Lotus/Upgrades/Mods/Melee/WeaponStunChanceMod": {
         "name": "/Lotus/Language/Items/MeleeModStunChance",
@@ -12345,6 +12530,20 @@
         "tradable": true,
         "introducedAt": 1381356724
     },
+    "/Lotus/Upgrades/Mods/Melee/DualStat/CorrosiveRangeMeleeMod": {
+        "name": "/Lotus/Language/Upgrades/CorrosiveRangeMeleeMod",
+        "icon": "/Lotus/Interface/Cards/Images/Melee/CorrosiveRangeMeleeMod.png",
+        "polarity": "AP_ATTACK",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 4,
+        "fusionLimit": 3,
+        "compat": "/Lotus/Weapons/Tenno/Melee/PlayerMeleeWeapon",
+        "compatName": "Melee",
+        "type": "MELEE",
+        "tradable": true,
+        "introducedAt": 1796832211
+    },
     "/Lotus/Upgrades/Mods/Melee/DualStat/ComboTimeStatusChanceMod": {
         "name": "/Lotus/Language/Mods/ComboTimeStatusChanceMod",
         "icon": "/Lotus/Interface/Cards/Images/Melee/ComboTimeStatusChanceMod.png",
@@ -13487,6 +13686,34 @@
         "tradable": true,
         "introducedAt": 1572552442
     },
+    "/Lotus/Upgrades/Mods/DataSpike/Assassin/ExplodeOnExecutionMod": {
+        "name": "/Lotus/Language/Mods/ParazonExplosionMod",
+        "icon": "/Lotus/Interface/Cards/Images/DataSpike/ExplodeOnExecutionMod.png",
+        "polarity": "AP_UNIVERSAL",
+        "rarity": "COMMON",
+        "codexSecret": false,
+        "baseDrain": 0,
+        "fusionLimit": 0,
+        "compat": "/Lotus/Weapons/Tenno/HackingDevices/TnHackingDevice/TnHackingDeviceWeapon",
+        "compatName": "Parazon",
+        "type": "PARAZON",
+        "tradable": true,
+        "introducedAt": 1796832211
+    },
+    "/Lotus/Upgrades/Mods/DataSpike/Assassin/ElementalAmmoOnEximusExecutionMod": {
+        "name": "/Lotus/Language/Mods/ParazonElementalAmmoMod",
+        "icon": "/Lotus/Interface/Cards/Images/DataSpike/ElementalAmmoOnEximusExecutionMod.png",
+        "polarity": "AP_UNIVERSAL",
+        "rarity": "COMMON",
+        "codexSecret": false,
+        "baseDrain": 0,
+        "fusionLimit": 0,
+        "compat": "/Lotus/Weapons/Tenno/HackingDevices/TnHackingDevice/TnHackingDeviceWeapon",
+        "compatName": "Parazon",
+        "type": "PARAZON",
+        "tradable": true,
+        "introducedAt": 1796832211
+    },
     "/Lotus/Upgrades/Mods/Bows/Event/Nightwave/NightwaveStalkerBowAugmentMod": {
         "name": "/Lotus/Language/Mods/NightwaveStalkerBowAugmentModName",
         "icon": "/Lotus/Interface/Cards/Images/Nightwave/NightwaveStalkerBowAugmentMod.png",
@@ -13598,6 +13825,20 @@
         "type": "AURA",
         "tradable": true,
         "introducedAt": 1734098693
+    },
+    "/Lotus/Upgrades/Mods/Aura/PlayerStatusChanceAuraMod": {
+        "name": "/Lotus/Language/Mods/PlayerStatusChanceAuraMod",
+        "icon": "/Lotus/Interface/Cards/Images/Auras/PlayerStatusChanceAuraMod.png",
+        "polarity": "AP_ATTACK",
+        "rarity": "UNCOMMON",
+        "codexSecret": false,
+        "baseDrain": -2,
+        "fusionLimit": 5,
+        "compat": "/Lotus/Types/Game/PowerSuits/PlayerPowerSuit",
+        "compatName": "AURA",
+        "type": "AURA",
+        "tradable": true,
+        "introducedAt": 1796832211
     },
     "/Lotus/Upgrades/Mods/Aura/PlayerSprintAuraMod": {
         "name": "/Lotus/Language/Items/PlayerSprintBuffName",
@@ -13738,6 +13979,20 @@
         "type": "AURA",
         "tradable": true,
         "introducedAt": 1355892773
+    },
+    "/Lotus/Upgrades/Mods/Aura/PlayerOvershieldMaxAuraMod": {
+        "name": "/Lotus/Language/Mods/PlayerOvershieldMaxAuraMod",
+        "icon": "/Lotus/Interface/Cards/Images/Auras/PlayerOvershieldMaxAuraMod.png",
+        "polarity": "AP_DEFENSE",
+        "rarity": "UNCOMMON",
+        "codexSecret": false,
+        "baseDrain": -2,
+        "fusionLimit": 5,
+        "compat": "/Lotus/Types/Game/PowerSuits/PlayerPowerSuit",
+        "compatName": "AURA",
+        "type": "AURA",
+        "tradable": true,
+        "introducedAt": 1796832211
     },
     "/Lotus/Upgrades/Mods/Aura/PlayerMeleeStartingComboAuraMod": {
         "name": "/Lotus/Language/Upgrades/PlayerMeleeStartingComboAuraMod",
@@ -14189,6 +14444,19 @@
         "tradable": true,
         "introducedAt": 1414155128
     },
+    "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingWeaponTauDamageMod": {
+        "name": "/Lotus/Language/Upgrades/WeaponTauDamageArchGunMod",
+        "icon": "/Lotus/Interface/Cards/Images/ArchwingMods/ArchwingRifle/ArchwingWeaponElectricityDamageModRifle.png",
+        "polarity": "AP_TACTIC",
+        "rarity": "UNCOMMON",
+        "codexSecret": false,
+        "baseDrain": 4,
+        "fusionLimit": 5,
+        "compat": "/Lotus/Weapons/Tenno/Archwing/Primary/ArchGun",
+        "compatName": "Archgun",
+        "type": "ARCH-GUN",
+        "tradable": true
+    },
     "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingWeaponFreezeDamageMod": {
         "name": "/Lotus/Language/Items/ArchwingWeaponFreezeDamageRifle",
         "icon": "/Lotus/Interface/Cards/Images/ArchwingMods/ArchwingRifle/ArchwingWeaponFreezeDamageModRifle.png",
@@ -14511,6 +14779,20 @@
         "tradable": true,
         "introducedAt": 1541709980
     },
+    "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingEventCorrosiveAmmoMaxRifleMod": {
+        "name": "/Lotus/Language/Upgrades/ArchwingEventCorrosiveAmmoMaxRifleMod",
+        "icon": "/Lotus/Interface/Cards/Images/ArchwingMods/ArchwingRifle/ArchwingEventCorrosiveAmmoMaxRifleMod.png",
+        "polarity": "AP_ATTACK",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 4,
+        "fusionLimit": 3,
+        "compat": "/Lotus/Weapons/Tenno/Archwing/Primary/ArchGun",
+        "compatName": "Archgun",
+        "type": "ARCH-GUN",
+        "tradable": true,
+        "introducedAt": 1796832211
+    },
     "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingEventColdStatusRifleMod": {
         "name": "/Lotus/Language/Items/ArchwingColdEventRifleMod",
         "icon": "/Lotus/Interface/Cards/Images/ArchwingMods/ArchwingRifle/ArchwingEventColdStatusRifleMod.png",
@@ -14600,7 +14882,7 @@
         "icon": "/Lotus/Interface/Cards/Images/ArchwingMods/ArchwingRifle/ArchwingWeaponToxinDamageModRifle.png",
         "polarity": "AP_DEFENSE",
         "rarity": "LEGENDARY",
-        "codexSecret": true,
+        "codexSecret": false,
         "baseDrain": 4,
         "fusionLimit": 10,
         "compat": "/Lotus/Weapons/Tenno/Archwing/Primary/ArchGun",
@@ -14608,6 +14890,20 @@
         "type": "ARCH-GUN",
         "tradable": true,
         "introducedAt": 1766089174
+    },
+    "/Lotus/Upgrades/Mods/Archwing/Rifle/Expert/ArchwingWeaponFireDamageModExpert": {
+        "name": "/Lotus/Language/Mods/ArchwingWeaponFireDamageModExpert",
+        "icon": "/Lotus/Interface/Cards/Images/ArchwingMods/ArchwingRifle/ArchwingWeaponFireDamageModRifle.png",
+        "polarity": "AP_ATTACK",
+        "rarity": "LEGENDARY",
+        "codexSecret": false,
+        "baseDrain": 4,
+        "fusionLimit": 10,
+        "compat": "/Lotus/Weapons/Tenno/Archwing/Primary/ArchGun",
+        "compatName": "Archgun",
+        "type": "ARCH-GUN",
+        "tradable": true,
+        "introducedAt": 1778698740
     },
     "/Lotus/Upgrades/Mods/Archwing/Rifle/Expert/ArchwingRifleDamageAmountModExpert": {
         "name": "/Lotus/Language/Mods/ArchwingRifleDamageAmountModExpert",
@@ -14636,6 +14932,19 @@
         "type": "ARCH-MELEE",
         "tradable": true,
         "introducedAt": 1414155128
+    },
+    "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingWeaponTauDamageMod": {
+        "name": "/Lotus/Language/Upgrades/WeaponTauDamageArchMeleeMod",
+        "icon": "/Lotus/Interface/Cards/Images/ArchwingMods/ArchwingMelee/ArchwingWeaponFireDamageModMelee.png",
+        "polarity": "AP_TACTIC",
+        "rarity": "UNCOMMON",
+        "codexSecret": false,
+        "baseDrain": 4,
+        "fusionLimit": 5,
+        "compat": "/Lotus/Weapons/Tenno/Archwing/Melee/ArchMeleeWeapon",
+        "compatName": "Archmelee",
+        "type": "ARCH-MELEE",
+        "tradable": true
     },
     "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingWeaponFreezeDamageMod": {
         "name": "/Lotus/Language/Items/ArchwingWeaponFreezeDamageMelee",
@@ -14847,6 +15156,20 @@
         "type": "ARCH-MELEE",
         "tradable": true,
         "introducedAt": 1541709980
+    },
+    "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingEventCorrosiveMeleeDamageMeleeMod": {
+        "name": "/Lotus/Language/Upgrades/ArchwingEventCorrosiveMeleeDamageMeleeMod",
+        "icon": "/Lotus/Interface/Cards/Images/ArchwingMods/ArchwingMelee/ArchwingEventCorrosiveMeleeDamageMeleeMod.png",
+        "polarity": "AP_ATTACK",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 4,
+        "fusionLimit": 3,
+        "compat": "/Lotus/Weapons/Tenno/Archwing/Melee/ArchMeleeWeapon",
+        "compatName": "Archmelee",
+        "type": "ARCH-MELEE",
+        "tradable": true,
+        "introducedAt": 1796832211
     },
     "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingEventColdStatusMeleeMod": {
         "name": "/Lotus/Language/Items/ArchwingColdEventMeleeMod",
@@ -16042,7 +16365,8 @@
         "compat": "/Lotus/Types/Game/SentinelPowerSuit",
         "compatName": "COMPANION",
         "incompatibilityTags": [
-            "VENARI_MOD"
+            "VENARI_MOD",
+            "LAIKA_MOD"
         ],
         "type": "SENTINEL",
         "tradable": true,
@@ -16352,6 +16676,9 @@
         "fusionLimit": 5,
         "compat": "/Lotus/Types/Friendly/Pets/ZanukaPets/ZanukaPetPowerSuit",
         "compatName": "Hound",
+        "incompatibilityTags": [
+            "LAIKA_MOD"
+        ],
         "type": "SENTINEL",
         "tradable": true,
         "introducedAt": 1625583730
@@ -17689,6 +18016,21 @@
         "tradable": true,
         "introducedAt": 1471627975
     },
+    "/Lotus/Powersuits/Sandman/SandmanPassiveAugmentCard": {
+        "name": "/Lotus/Language/Suits/InarosPassiveAbilityAugment1Name",
+        "icon": "/Lotus/Interface/Cards/Images/AbilityAugments/SandmanPassiveAugmentCard.png",
+        "polarity": "AP_POWER",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 6,
+        "fusionLimit": 3,
+        "compat": "/Lotus/Powersuits/Sandman/SandmanBaseSuit",
+        "compatName": "Inaros",
+        "type": "WARFRAME",
+        "subtype": "/Lotus/Powersuits/Sandman/SandmanBaseSuit",
+        "tradable": true,
+        "introducedAt": 1796832211
+    },
     "/Lotus/Powersuits/Sandman/SandmanBlastAugmentCard": {
         "name": "/Lotus/Language/Suits/SandmanBlastAbilityAugment1Name",
         "icon": "/Lotus/Interface/Cards/Images/AbilityAugments/InarosDesiccationAugment.png",
@@ -17733,6 +18075,21 @@
         "subtype": "/Lotus/Powersuits/Runner/RunnerBaseSuit",
         "tradable": true,
         "introducedAt": 1605832026
+    },
+    "/Lotus/Powersuits/Runner/RunnerRedlineAugmentCard": {
+        "name": "/Lotus/Language/Suits/RunnerRedlineAugment1Name",
+        "icon": "/Lotus/Interface/Cards/Images/AbilityAugments/RunnerRedlineAugmentCard.png",
+        "polarity": "AP_POWER",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 6,
+        "fusionLimit": 3,
+        "compat": "/Lotus/Powersuits/Runner/RunnerBaseSuit",
+        "compatName": "Gauss",
+        "type": "WARFRAME",
+        "subtype": "/Lotus/Powersuits/Runner/RunnerBaseSuit",
+        "tradable": true,
+        "introducedAt": 1796832211
     },
     "/Lotus/Powersuits/Rhino/RhinoStompAugmentCard": {
         "name": "/Lotus/Language/Suits/RhinoStompAbilityAugment1Name",
@@ -19824,6 +20181,21 @@
         "tradable": true,
         "introducedAt": 1790175780
     },
+    "/Lotus/Powersuits/Dagath/DagathHorseAugmentCard": {
+        "name": "/Lotus/Language/Suits/DagathHorseAbilityAugment1Name",
+        "icon": "/Lotus/Interface/Cards/Images/AbilityAugments/DagathHorseAugmentCard.png",
+        "polarity": "AP_POWER",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 6,
+        "fusionLimit": 3,
+        "compat": "/Lotus/Powersuits/Dagath/DagathBaseSuit",
+        "compatName": "Dagath",
+        "type": "WARFRAME",
+        "subtype": "/Lotus/Powersuits/Dagath/DagathBaseSuit",
+        "tradable": true,
+        "introducedAt": 1796832211
+    },
     "/Lotus/Powersuits/Dagath/DagathApparitionAugmentCard": {
         "name": "/Lotus/Language/Suits/DagathApparitionAbilityAugment1Name",
         "icon": "/Lotus/Interface/Cards/Images/AbilityAugments/DagathApparitionAugment.png",
@@ -19944,6 +20316,21 @@
         "subtype": "/Lotus/Powersuits/Choir/ChoirBaseSuit",
         "tradable": true,
         "introducedAt": 1750863779
+    },
+    "/Lotus/Powersuits/Choir/ChoirEruptAugmentCard": {
+        "name": "/Lotus/Language/Suits/ChoirEruptAbilityAugment1Name",
+        "icon": "/Lotus/Interface/Cards/Images/AbilityAugments/ChoirEruptAugmentCard.png",
+        "polarity": "AP_POWER",
+        "rarity": "RARE",
+        "codexSecret": false,
+        "baseDrain": 6,
+        "fusionLimit": 3,
+        "compat": "/Lotus/Powersuits/Choir/ChoirBaseSuit",
+        "compatName": "Jade",
+        "type": "WARFRAME",
+        "subtype": "/Lotus/Powersuits/Choir/ChoirBaseSuit",
+        "tradable": true,
+        "introducedAt": 1796832211
     },
     "/Lotus/Powersuits/BrokenFrame/GraspAugmentCard": {
         "name": "/Lotus/Language/Suits/BrokenGraspAbilityAugment1Name",
@@ -20510,26 +20897,10 @@
         "baseDrain": 4,
         "fusionLimit": 10,
         "compat": "/Lotus/Weapons/Tenno/Archwing/Primary/ArchGun",
-        "excludeFromCodex": true,
         "compatName": "Archgun",
         "type": "ARCH-GUN",
         "tradable": true,
         "introducedAt": 9999999999
-    },
-    "/Lotus/Upgrades/Mods/Archwing/Rifle/Expert/ArchwingWeaponFireDamageModExpert": {
-        "name": "/Lotus/Language/Mods/ArchwingWeaponFireDamageModExpert",
-        "icon": "/Lotus/Interface/Cards/Images/ArchwingMods/ArchwingRifle/ArchwingWeaponFireDamageModRifle.png",
-        "polarity": "AP_ATTACK",
-        "rarity": "LEGENDARY",
-        "codexSecret": true,
-        "baseDrain": 4,
-        "fusionLimit": 10,
-        "compat": "/Lotus/Weapons/Tenno/Archwing/Primary/ArchGun",
-        "excludeFromCodex": true,
-        "compatName": "Archgun",
-        "type": "ARCH-GUN",
-        "tradable": true,
-        "introducedAt": 1778698740
     },
     "/Lotus/Upgrades/Mods/Archwing/Rifle/Expert/ArchwingWeaponFreezeDamageModExpert": {
         "name": "/Lotus/Language/Mods/ArchwingWeaponFreezeDamageModExpert",
@@ -20540,7 +20911,6 @@
         "baseDrain": 4,
         "fusionLimit": 10,
         "compat": "/Lotus/Weapons/Tenno/Archwing/Primary/ArchGun",
-        "excludeFromCodex": true,
         "compatName": "Archgun",
         "type": "ARCH-GUN",
         "tradable": true,
@@ -21833,7 +22203,7 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.01,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponPunctureDamage"
                     }
                 ]
@@ -21937,7 +22307,7 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.01,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponImpactDamage"
                     }
                 ]
@@ -21971,7 +22341,7 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.01,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponSlashDamage"
                     }
                 ]
@@ -22580,7 +22950,7 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.0133,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponPunctureDamage"
                     }
                 ]
@@ -22600,7 +22970,7 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.0133,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponImpactDamage"
                     }
                 ]
@@ -22620,7 +22990,7 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.0133,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponSlashDamage"
                     }
                 ]
@@ -24521,7 +24891,7 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.01333,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponPunctureDamage"
                     }
                 ]
@@ -24625,7 +24995,7 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.013333,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponImpactDamage"
                     }
                 ]
@@ -24659,7 +25029,7 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.013333,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponSlashDamage"
                     }
                 ]
@@ -26454,7 +26824,7 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.01333,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponPunctureDamage"
                     }
                 ]
@@ -26558,7 +26928,7 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.013333,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponImpactDamage"
                     }
                 ]
@@ -26592,7 +26962,7 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.013333,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponSlashDamage"
                     }
                 ]
@@ -28509,7 +28879,7 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.01333,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponPunctureDamage"
                     }
                 ]
@@ -28616,7 +28986,7 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.013333,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponImpactDamage"
                     }
                 ]
@@ -28650,7 +29020,7 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.013333,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponSlashDamage"
                     }
                 ]
@@ -30562,7 +30932,7 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.01333,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponPunctureDamage"
                     }
                 ]
@@ -30669,7 +31039,7 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.013333,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponImpactDamage"
                     }
                 ]
@@ -30703,7 +31073,7 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.013333,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponSlashDamage"
                     }
                 ]
@@ -32454,6 +32824,7 @@
             "/Lotus/Weapons/Infested/InfestedLich/LongGuns/1999InfShotgun/1999InfShotgunWeapon",
             "/Lotus/Weapons/Infested/LongGuns/InfArmCannon/InfArmCannon",
             "/Lotus/Weapons/Infested/LongGuns/Tentacluster/InfestedShotgun",
+            "/Lotus/Weapons/Sentients/SentBryskoShotgun/SentBryskoShotgunPlayer",
             "/Lotus/Weapons/Tenno/LongGuns/DoubleBarrelShotgun/TennoDoubleBarrelShotgun",
             "/Lotus/Weapons/Tenno/LongGuns/PaxDuviricusShotgun/PaxDuviricusShotgun",
             "/Lotus/Weapons/Tenno/LongGuns/RevenantShotgun/RevenantShotgun",
@@ -32509,11 +32880,11 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.0133,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponPunctureDamage"
                     },
                     {
-                        "value": 0.0665
+                        "value": 0.1
                     }
                 ]
             },
@@ -32532,11 +32903,11 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.0133,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponImpactDamage"
                     },
                     {
-                        "value": 0.0665
+                        "value": 0.1
                     }
                 ]
             },
@@ -32555,11 +32926,11 @@
                 ],
                 "upgradeValues": [
                     {
-                        "value": 0.0133,
+                        "value": 0.02,
                         "locTag": "/Lotus/Language/Upgrades/WeaponSlashDamage"
                     },
                     {
-                        "value": 0.0665
+                        "value": 0.1
                     }
                 ]
             },
@@ -32882,8 +33253,8 @@
             },
             {
                 "tag": "WeaponMeleeHeavyAttackDamageMod",
-                "prefixTag": "/Lotus/Language/Omega/MeleeComboGainBonusPrefix",
-                "suffixTag": "/Lotus/Language/Omega/MeleeComboGainBonusSuffix",
+                "prefixTag": "/Lotus/Language/Omega/ChannelingDamagePrefix",
+                "suffixTag": "/Lotus/Language/Omega/ChannelingDamageSuffix",
                 "canBeBuff": true,
                 "canBeCurse": false,
                 "isAdvancedTrait": true,
@@ -32896,8 +33267,8 @@
             },
             {
                 "tag": "WeaponMeleeHeavyAttackChargeMod",
-                "prefixTag": "/Lotus/Language/Omega/MeleeComboGainBonusPrefix",
-                "suffixTag": "/Lotus/Language/Omega/MeleeComboGainBonusSuffix",
+                "prefixTag": "/Lotus/Language/Omega/ChannelingEfficiencyPrefix",
+                "suffixTag": "/Lotus/Language/Omega/ChannelingEfficiencySuffix",
                 "canBeBuff": true,
                 "canBeCurse": false,
                 "isAdvancedTrait": true,
@@ -32910,8 +33281,8 @@
             },
             {
                 "tag": "WeaponMeleeParryAngleMod",
-                "prefixTag": "/Lotus/Language/Omega/MeleeComboGainBonusPrefix",
-                "suffixTag": "/Lotus/Language/Omega/MeleeComboGainBonusSuffix",
+                "prefixTag": "/Lotus/Language/Omega/ParryAnglePrefix",
+                "suffixTag": "/Lotus/Language/Omega/ParryAngleSuffix",
                 "canBeBuff": true,
                 "canBeCurse": false,
                 "isAdvancedTrait": true,
@@ -32924,8 +33295,8 @@
             },
             {
                 "tag": "WeaponMeleeSlamDamageMod",
-                "prefixTag": "/Lotus/Language/Omega/MeleeComboGainBonusPrefix",
-                "suffixTag": "/Lotus/Language/Omega/MeleeComboGainBonusSuffix",
+                "prefixTag": "/Lotus/Language/Omega/SlamDamagePrefix",
+                "suffixTag": "/Lotus/Language/Omega/SlamDamageSuffix",
                 "canBeBuff": true,
                 "canBeCurse": false,
                 "isAdvancedTrait": true,
@@ -34477,6 +34848,8 @@
             "/Lotus/Weapons/Lasria/LasGooSickle/LasGooSicklePlayerWeapon",
             "/Lotus/Weapons/Operator/Melee/DrifterTazer/DrifterTazerPlayerWep",
             "/Lotus/Weapons/Orokin/BallasSword/BallasSwordWeapon",
+            "/Lotus/Weapons/Sentients/SentEntBryskoFists/SentEntBryskoFistWeaponPlayer",
+            "/Lotus/Weapons/Sentients/SentEntTonfa/SentEntTonfaWeapon",
             "/Lotus/Weapons/Sentients/SentJointedScythe/SentJointedScytheWeapon",
             "/Lotus/Weapons/Tenno/Archwing/Melee/ExaltedArchScythe/ExaltedAWScytheWeapon",
             "/Lotus/Weapons/Tenno/Bayonet/TnBayonetMeleeWeapon",
@@ -35331,6 +35704,44 @@
         "description": "/Lotus/Language/Pets/KubrowHelminthFerocityModDesc",
         "isFrivolous": true,
         "tradable": false
+    },
+    "/Lotus/Upgrades/Mods/Sets/Alliance/PistolAllianceModA": {
+        "name": "/Lotus/Language/Mods/PistolAllianceModA",
+        "icon": "/Lotus/Interface/Cards/Images/Pistol/PistolAllianceModA.png",
+        "polarity": "AP_UMBRA",
+        "rarity": "LEGENDARY",
+        "codexSecret": true,
+        "baseDrain": 6,
+        "fusionLimit": 10,
+        "compat": "/Lotus/Weapons/Tenno/Pistol/LotusPistol",
+        "compatName": "Pistol",
+        "type": "SECONDARY",
+        "modSet": "/Lotus/Upgrades/Mods/Sets/Alliance/AllianceSetMod",
+        "modSetValues": [
+            0.25,
+            0.5
+        ],
+        "tradable": false,
+        "introducedAt": 1796832211
+    },
+    "/Lotus/Upgrades/Mods/Sets/Alliance/PistolAllianceModB": {
+        "name": "/Lotus/Language/Mods/PistolAllianceModB",
+        "icon": "/Lotus/Interface/Cards/Images/Pistol/PistolAllianceModB.png",
+        "polarity": "AP_UMBRA",
+        "rarity": "LEGENDARY",
+        "codexSecret": true,
+        "baseDrain": 6,
+        "fusionLimit": 10,
+        "compat": "/Lotus/Weapons/Tenno/Pistol/LotusPistol",
+        "compatName": "Pistol",
+        "type": "SECONDARY",
+        "modSet": "/Lotus/Upgrades/Mods/Sets/Alliance/AllianceSetMod",
+        "modSetValues": [
+            0.25,
+            0.5
+        ],
+        "tradable": false,
+        "introducedAt": 1796832211
     },
     "/Lotus/Upgrades/Mods/Shotgun/Beginner/WeaponAmmoMaxModBeginner": {
         "name": "/Lotus/Language/Items/ShotgunModAmmoMax",

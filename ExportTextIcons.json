@@ -285,7 +285,9 @@
     },
     "MOUSE_B1": {
         "DIT_PC": "/EE/Interface/Graphics/PlatformKeys/MouseButton01_d.png",
-        "DIT_XBONE": "/EE/Interface/Graphics/PlatformKeys/MouseButton01_d.png"
+        "DIT_XBONE": "/EE/Interface/Graphics/PlatformKeys/MouseButton01_d.png",
+        "DIT_IOS": "/EE/Interface/Graphics/PlatformKeys/IOSController/IOSTap2_d.png",
+        "DIT_ANDROID": "/EE/Interface/Graphics/PlatformKeys/IOSController/IOSTap2_d.png"
     },
     "MOUSE_B2": {
         "DIT_PC": "/EE/Interface/Graphics/PlatformKeys/MouseWheelButton_d.png",
@@ -2297,5 +2299,33 @@
     },
     "IOS_VESSEL_GAZE": {
         "DIT_AUTO": "/EE/Interface/Graphics/PlatformKeys/IOSController/AbilityIcons/VesselLaser_d.png"
-    }
+    },
+    "NEW": {
+        "DIT_AUTO": "/Lotus/Interface/Icons/ExclaimPending.png"
+    },
+    "TAU_CREDITS": {},
+    "DT_SENTIENT_IMPACT": {},
+    "DT_SENTIENT_IMPACT_COLOR": {},
+    "DT_SENTIENT_IMPACT_COLOR_NO_ADV": {},
+    "DT_SENTIENT_IMPACT_OUTLINE": {},
+    "DT_SENTIENT_PUNCTURE": {},
+    "DT_SENTIENT_PUNCTURE_COLOR": {},
+    "DT_SENTIENT_PUNCTURE_COLOR_NO_ADV": {},
+    "DT_SENTIENT_PUNCTURE_OUTLINE": {},
+    "DT_SENTIENT_SLASH": {},
+    "DT_SENTIENT_SLASH_COLOR": {},
+    "DT_SENTIENT_SLASH_COLOR_NO_ADV": {},
+    "DT_SENTIENT_SLASH_OUTLINE": {},
+    "PERITA_JAMMING_STATION_POWER": {},
+    "PERITA_JAMMING_STATION_NO_POWER": {},
+    "HYDRAULYSTIC_FLUID": {},
+    "LASTBLOOM_SIGNET": {},
+    "UNIVERSAL_AMNIOTIKA": {},
+    "BITS": {},
+    "TAU_SURVIVAL_PILLAR_MARKER": {},
+    "TAU_SURVIVAL_PILLAR_OUTLINE_MARKER": {},
+    "TAU_CREDITS_OUTLINE": {},
+    "IOS_BRYSKO_CORECRACKER": {},
+    "TAU_CHIPS": {},
+    "LOCKED_LEFT_ALIGN": {}
 }
