@@ -90304,7 +90304,7 @@
             "shield": 1750,
             "hitProxies": [
                 {
-                    "bone": "GAME_C1_SPINE4",
+                    "bone": "GAME_C1_HEADEXT1",
                     "type": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/HitProxies/TscEsoptrolystWeakpoint"
                 },
                 {
@@ -90435,7 +90435,7 @@
             "shield": 1750,
             "hitProxies": [
                 {
-                    "bone": "GAME_C1_SPINE4",
+                    "bone": "GAME_C1_HEAD2",
                     "type": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/HitProxies/TscEsoptrolystWeakpoint"
                 },
                 {
@@ -90570,7 +90570,7 @@
             "shield": 1750,
             "hitProxies": [
                 {
-                    "bone": "GAME_C1_SPINE4",
+                    "bone": "GAME_C1_HEAD2",
                     "type": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/HitProxies/TscEsoptrolystWeakpoint"
                 },
                 {
@@ -90705,7 +90705,7 @@
             "shield": 1750,
             "hitProxies": [
                 {
-                    "bone": "GAME_C1_SPINE4",
+                    "bone": "GAME_C1_HEAD2",
                     "type": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/HitProxies/TscEsoptrolystWeakpoint"
                 },
                 {
@@ -90824,7 +90824,7 @@
             "shield": 1750,
             "hitProxies": [
                 {
-                    "bone": "GAME_C1_SPINE4",
+                    "bone": "GAME_C1_HEAD2",
                     "type": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/HitProxies/TscEsoptrolystWeakpoint"
                 },
                 {
@@ -90969,6 +90969,10 @@
                 {
                     "bone": "GAME_C1_HEADEXT1",
                     "type": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/HitProxies/TscEsoptrolystBodyAttachBottom"
+                },
+                {
+                    "bone": "GAME_C1_HEADEXT1",
+                    "type": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/HitProxies/TscEsoptrolystWeakpoint"
                 }
             ],
             "unhandledProcTypes": []
@@ -91092,6 +91096,10 @@
                 {
                     "bone": "GAME_C1_HEAD2",
                     "type": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/HitProxies/TscEsoptrolystFaceAttach"
+                },
+                {
+                    "bone": "GAME_C1_HEAD2",
+                    "type": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/HitProxies/TscEsoptrolystWeakpoint"
                 }
             ],
             "unhandledProcTypes": []

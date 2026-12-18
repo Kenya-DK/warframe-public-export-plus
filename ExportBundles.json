@@ -3273,8 +3273,7 @@
                 "purchaseQuantity": 1
             }
         ],
-        "platinumCost": 35,
-        "excludeFromMarket": true
+        "platinumCost": 35
     },
     "/Lotus/Types/StoreItems/Packages/AOTZSupporterPackA": {
         "name": "/Lotus/Language/Bundles/AotZSupporterPackAName",
@@ -10360,8 +10359,7 @@
                 "purchaseQuantity": 1
             }
         ],
-        "platinumCost": 465,
-        "excludeFromMarket": true
+        "platinumCost": 465
     },
     "/Lotus/Types/StoreItems/Packages/HolsterSeriesOnePack": {
         "name": "/Lotus/Language/Items/HolsterSeriesOnePackName",
@@ -32129,8 +32127,7 @@
                 "purchaseQuantity": 1
             }
         ],
-        "platinumCost": 110,
-        "excludeFromMarket": true
+        "platinumCost": 110
     },
     "/Lotus/Types/StoreItems/Packages/TnGuandaoBundle": {
         "name": "/Lotus/Language/Bundles/TnGuandaoBundleName",
@@ -32265,8 +32262,7 @@
                 "purchaseQuantity": 1
             }
         ],
-        "platinumCost": 145,
-        "excludeFromMarket": true
+        "platinumCost": 145
     },
     "/Lotus/Types/StoreItems/Packages/TNWSupporterPackA": {
         "name": "/Lotus/Language/Bundles/TheNewWarSupporterPackAName",
